@@ -1,0 +1,25 @@
+# Environment and API Credentials
+# Ignore the file containing sensitive API keys and secrets
+.env
+
+# Jupyter Notebook Files
+# Ignore hidden directory for notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual Environments (Optional, but highly recommended)
+# Ignore common Python virtual environment folders
+/venv
+/.venv
+/env
+/bin
+/lib/
+/include/
+
+# Compiled Python files
+# Ignore compiled bytecode
+__pycache__/
+*.pyc
+
+# OS generated files
+.DS_Store
+Thumbs.db
