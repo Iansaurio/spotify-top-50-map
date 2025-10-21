@@ -6,6 +6,8 @@ This Jupyter Notebook (`Spoty_Top_50.ipynb`) retrieves the current artists from 
 
 The goal is to analyze the global/regional spread of the most popular music based on data directly from Spotify.
 
+![Spotify Top 50 Map](spotify_top50_map.png)
+
 ## Features
 
 * **Spotify API Integration:** Uses the Spotify Web API (Client Credentials Flow) to securely retrieve track and artist data.
@@ -43,15 +45,6 @@ To run this notebook, you need:
     CLIENT_ID=YOUR_SPOTIFY_CLIENT_ID
     CLIENT_SECRET=YOUR_SPOTIFY_CLIENT_SECRET
     ```
-
-### Usage
-
-1.  Open the Jupyter Notebook:
-    ```bash
-    jupyter notebook Spoty_Top_50.ipynb
-    ```
-2.  Run the cells sequentially.
-3.  The final result will be an interactive map displayed in the notebook output, and (`spotify_top50_map.png`) saved in the project directory.
 
 ## 📌 Dependencies
 
